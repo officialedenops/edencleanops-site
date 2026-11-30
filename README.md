@@ -15,7 +15,7 @@ The app itself lives in a separate repo and runs at `app.edencleanops.co.uk`.
 | `assets/eden-logo.png` | EDEN logo (cream, for dark backgrounds) |
 | `favicon.svg` | Browser tab icon |
 | `api/request-access.js` | Emails each request to you and a confirmation to the requester, via Resend |
-| `vercel.json` | Clean URLs, www → non-www redirect, security headers |
+| `vercel.json` | Clean URLs and security headers (Vercel redirects edencleanops.co.uk → www) |
 
 ## Go live
 
