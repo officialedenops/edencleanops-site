@@ -6,14 +6,12 @@
 //   FROM_EMAIL      - a sender on your verified Resend domain,
 //                     e.g. "Eden Clean Ops <hello@mail.edencleanops.co.uk>"
 
+import { teamEmail, confirmationEmail } from '../lib/emails.js';
+
 const TEAM_SIZES = ['Just me', '2 to 5', '6 to 15', '16 or more'];
 
 function clean(value, max) {
   return String(value ?? '').replace(/[\r\n]+/g, ' ').trim().slice(0, max);
-}
-
-function escapeHtml(s) {
-  return s.replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 }
 
 async function sendEmail(payload) {
@@ -69,38 +67,13 @@ export default async function handler(req, res) {
 
   try {
     // 1. Tell the team. Replying goes straight to the requester.
-    await sendEmail({
-      from: FROM_EMAIL,
-      to: [CONTACT_EMAIL],
-      reply_to: email,
-      subject: `Free trial request: ${business}`,
-      text: rows.map(([k, v]) => `${k}: ${v}`).join('\n'),
-      html:
-        '<table cellpadding="6" style="font-family:Arial,sans-serif;font-size:14px">' +
-        rows.map(([k, v]) => `<tr><td style="color:#5F615A">${k}</td><td><strong>${escapeHtml(v)}</strong></td></tr>`).join('') +
-        '</table>',
-    });
+    await sendEmail({ from: FROM_EMAIL, to: [CONTACT_EMAIL], reply_to: email, ...teamEmail({ rows, name, email, business }) });
 
     // 2. Confirm to the requester. Failure here shouldn't lose the request.
     try {
-      await sendEmail({
-        from: FROM_EMAIL,
-        to: [email],
-        reply_to: CONTACT_EMAIL,
-        subject: 'We got your Eden Clean Ops trial request',
-        text:
-          `Hi ${name},\n\nThanks for requesting a free trial of Eden Clean Ops for ${business}. ` +
-          `We'll be in touch soon to set up your account.\n\n` +
-          `Any questions in the meantime, just reply to this email.\n\nThe Eden Clean Ops team`,
-        html:
-          `<div style="font-family:Arial,sans-serif;font-size:15px;line-height:1.55;color:#0F1117;max-width:520px">` +
-          `<p>Hi ${escapeHtml(name)},</p>` +
-          `<p>Thanks for requesting a free trial of Eden Clean Ops for <strong>${escapeHtml(business)}</strong>. We'll be in touch soon to set up your account.</p>` +
-          `<p>Any questions in the meantime, just reply to this email.</p>` +
-          `<p style="color:#28412F"><strong>The Eden Clean Ops team</strong></p></div>`,
-      });
+      await sendEmail({ from: FROM_EMAIL, to: [email], reply_to: CONTACT_EMAIL, ...confirmationEmail({ name, business }) });
     } catch (err) {
-      console.error('Confirmation email failed', err);
+      console.error('[request-access] confirmation failed:', err.message);
     }
 
     return res.redirect(303, '/thanks');
