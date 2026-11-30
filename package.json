@@ -1,0 +1,9 @@
+{
+  "name": "edencleanops-site",
+  "private": true,
+  "type": "module",
+  "description": "Marketing website for Eden Clean Ops (edencleanops.co.uk)",
+  "engines": {
+    "node": ">=20"
+  }
+}

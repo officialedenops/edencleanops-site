@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Request a free trial | Eden Clean Ops</title>
+<meta name="description" content="Request your 14-day free trial of Eden Clean Ops, software for UK cleaning businesses.">
+<meta name="theme-color" content="#28412F">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#F7F6F2;color:#0F1117;font-family:'DM Sans',system-ui,sans-serif}
+a{color:#28412F}a:hover{color:#1B2C20}
+.top{background:#28412F;color:#F7F6F2;position:relative;overflow:hidden;padding-bottom:120px}
+.top svg{position:absolute;top:120px;left:-360px;opacity:.12}
+.wrap{max-width:1200px;margin:0 auto;padding:0 clamp(20px,5vw,48px);position:relative}
+nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:24px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none;min-height:44px}
+.brand span.bar{width:1px;height:18px;background:rgba(247,246,242,.4)}
+.brand span.ops{font-size:12px;letter-spacing:.22em;font-weight:600;color:#F7F6F2}
+.navlink{color:#F7F6F2;font-weight:600;text-decoration:none;font-size:15px;min-height:44px;display:inline-flex;align-items:center;padding:0 8px}
+.navlink:hover{color:#F2B544}
+h1{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:clamp(36px,5vw,56px);line-height:1.06;letter-spacing:-.015em;margin:40px 0 16px;max-width:760px}
+.lead{margin:0;font-size:clamp(17px,1.6vw,19px);line-height:1.55;color:rgba(247,246,242,.85);max-width:620px}
+main{margin-top:-96px;padding-bottom:96px}
+.grid{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start}
+form{flex:2 1 520px;min-width:0;background:#fff;border:1px solid #E3E2DB;border-radius:28px;padding:clamp(24px,4vw,44px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;box-shadow:0 30px 60px rgba(15,17,23,.08)}
+.full{grid-column:1/-1}
+@media (max-width:640px){form{grid-template-columns:1fr}}
+label{display:flex;flex-direction:column;gap:8px;font-size:14px;font-weight:600}
+label small{font-weight:400;color:#5F615A}
+input,select,textarea{font:inherit;font-size:16px;color:#0F1117;background:#F7F6F2;border:1px solid #DAD9D2;border-radius:14px;padding:0 16px;height:52px;width:100%}
+textarea{height:auto;min-height:110px;padding:14px 16px;resize:vertical}
+input:focus,select:focus,textarea:focus{outline:0;border-color:#28412F;box-shadow:0 0 0 3px rgba(40,65,47,.16)}
+.hp{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+button{height:56px;border:0;border-radius:14px;background:#28412F;color:#F7F6F2;font:inherit;font-size:16px;font-weight:600;cursor:pointer}
+button:hover{background:#1B2C20}
+.note{margin:0;font-size:13px;line-height:1.5;color:#5F615A}
+.err{display:none;background:#FBE4E0;color:#7A1F12;border-radius:14px;padding:14px 16px;font-size:15px}
+.err.show{display:block}
+aside{flex:1 1 300px;min-width:0;padding-top:120px;display:flex;flex-direction:column;gap:18px}
+aside h2{font-family:'Fraunces',Georgia,serif;font-weight:500;font-size:26px;margin:0}
+aside ol{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;gap:16px}
+aside li{display:flex;gap:14px;font-size:15px;line-height:1.5;color:#3A3C36}
+aside li b{flex:none;width:32px;height:32px;border-radius:999px;background:#E4ECE6;color:#28412F;display:flex;align-items:center;justify-content:center;font-size:14px}
+footer{background:#0F1117;color:rgba(247,246,242,.7);font-size:13px;padding:28px 0}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{color:#F7F6F2}
+</style>
+</head>
+<body>
+<header class="top">
+  <svg aria-hidden="true" width="1800" height="760" viewBox="0 0 620 260"><path d="M10 230 C 150 230, 210 170, 280 120 S 460 40, 610 60" fill="none" stroke="#F7F6F2" stroke-width="22" stroke-linecap="round"/></svg>
+  <div class="wrap">
+    <nav aria-label="Main">
+      <a class="brand" href="/"><img src="/assets/eden-logo.png" alt="Eden" style="height:26px;width:auto;display:block"><span class="bar" aria-hidden="true"></span><span class="ops">CLEAN OPS</span></a>
+      <a class="navlink" href="https://app.edencleanops.co.uk">Sign in</a>
+    </nav>
+    <h1>Request your free trial.</h1>
+    <p class="lead">Tell us a little about your business and we'll set up your account with you. Try everything free for 14 days, then from £25 a month.</p>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="grid">
+    <form method="post" action="/api/request-access" novalidate>
+      <div class="err full" id="err" role="alert">Something went wrong sending your request. Please check your details and try again, or email <a href="mailto:hello@edencleanops.co.uk">hello@edencleanops.co.uk</a>.</div>
+      <label>Your name<input name="name" autocomplete="name" required maxlength="120"></label>
+      <label>Business name<input name="business" autocomplete="organization" required maxlength="160"></label>
+      <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
+      <label>Phone <small>(optional)</small><input name="phone" type="tel" autocomplete="tel" maxlength="40"></label>
+      <label class="full">How many cleaners do you have?
+        <select name="team" required>
+          <option value="">Choose one</option>
+          <option>Just me</option>
+          <option>2 to 5</option>
+          <option>6 to 15</option>
+          <option>16 or more</option>
+        </select>
+      </label>
+      <label class="full">How do you manage bookings now? <small>(optional)</small>
+        <textarea name="current" maxlength="2000" placeholder="For example: Google Calendar, WhatsApp, spreadsheets, another app"></textarea>
+      </label>
+      <div class="hp" aria-hidden="true"><label>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label></div>
+      <button type="submit" class="full">Request my free trial</button>
+      <p class="note full">We'll only use your details to set up your trial and contact you about it.</p>
+    </form>
+    <aside>
+      <h2>What happens next</h2>
+      <ol>
+        <li><b>1</b><span>We get in touch to say hello and answer any questions.</span></li>
+        <li><b>2</b><span>We set up your account and help you bring your customers and cleans across.</span></li>
+        <li><b>3</b><span>You use everything free for 14 days. Questions? <a href="mailto:hello@edencleanops.co.uk">hello@edencleanops.co.uk</a></span></li>
+      </ol>
+    </aside>
+  </div>
+</main>
+
+<footer><div class="wrap"><span>Eden Clean Ops, the first product from Eden Ops.</span><span><a href="/">Back to home</a></span></div></footer>
+<script>
+if (new URLSearchParams(location.search).has('error')) document.getElementById('err').classList.add('show');
+</script>
+</body>
+</html>

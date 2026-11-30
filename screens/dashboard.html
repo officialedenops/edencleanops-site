@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<meta name="viewport" content="width=390">
+<title>Dashboard</title>
+</head>
+<body>
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&amp;family=Fraunces:opsz,wght@9..144,500;9..144,600&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#28412F;text-decoration:none}
+.r{position:relative;width:390px;box-sizing:border-box;background:#F7F6F2;font-family:'DM Sans',system-ui,sans-serif;color:#0F1117;display:flex;flex-direction:column;font-size:15px;line-height:1.4}
+.t1{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:28px;line-height:1.15;margin:0}
+.t2{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:20px;line-height:1.2;margin:0}
+.ib{width:44px;height:44px;box-sizing:border-box;border-radius:14px;background:#fff;border:1px solid #E3E2DB;display:flex;align-items:center;justify-content:center;color:#0F1117;flex:none;cursor:pointer;padding:0}
+.card{background:#fff;border:1px solid #E7E5DE;border-radius:18px;padding:16px;display:flex;flex-direction:column;gap:12px}
+.chip{display:inline-flex;align-items:center;gap:6px;height:26px;padding:0 10px;border-radius:999px;font-size:12px;font-weight:600;white-space:nowrap;flex:none}
+.c1{background:#E3ECF8;color:#163F75}.c2{background:#FBEBCB;color:#6E4300}.c3{background:#DCEDE3;color:#1D5239}.c4{background:#ECEAE4;color:#4A4D53}.c5{background:#F8E0DC;color:#7A1515}
+.btn{height:52px;box-sizing:border-box;border-radius:14px;display:flex;align-items:center;justify-content:center;gap:8px;font-weight:600;font-size:16px;border:0;font-family:inherit;cursor:pointer;padding:0 16px}
+.bp{background:#28412F;color:#F7F6F2}.bo{background:#fff;color:#28412F;border:1.5px solid #28412F}.bs{height:44px;font-size:15px}
+.m{color:#5F615A}.s{font-size:13px}.b{font-weight:700}
+.row{display:flex;align-items:center;gap:12px;padding:12px 0;border-top:1px solid #EFEDE6;color:#0F1117}
+.lab{font-size:14px;font-weight:600;display:block;margin-bottom:8px}
+.in{min-height:52px;box-sizing:border-box;border-radius:14px;background:#fff;border:1px solid #DAD9D2;padding:0 16px;display:flex;align-items:center;gap:10px;font-size:15px;color:#0F1117;width:100%;font-family:inherit}
+.seg{display:flex;background:#ECEAE4;border-radius:12px;padding:4px;gap:4px}.seg>*{flex:1;height:36px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:14px;font-weight:600;color:#4A4D53;border:0;background:transparent;font-family:inherit}.seg>.on{background:#fff;color:#0F1117;box-shadow:0 1px 2px rgba(15,17,23,.12)}
+.nav{margin-top:auto;position:sticky;bottom:0;background:#fff;border-top:1px solid #E7E5DE;display:flex;padding:8px 6px 22px}.nav a{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;font-size:11px;font-weight:600;color:#6B6D66;padding:4px 0}.nav a span{width:52px;height:30px;border-radius:999px;display:flex;align-items:center;justify-content:center}.nav a.on{color:#28412F}.nav a.on span{background:#E4ECE6}
+.av{width:40px;height:40px;border-radius:999px;background:#E4ECE6;color:#28412F;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px;flex:none}
+.sec{font-size:12px;font-weight:700;letter-spacing:.08em;color:#5F615A;margin:0}
+</style>
+
+<div class="r" style="min-height:2200px;background:#F7F6F2">
+
+<div style="background:#28412F;position:relative;overflow:hidden;padding:20px 20px 56px">
+  <svg aria-hidden="true" width="620" height="260" viewBox="0 0 620 260" style="position:absolute;top:70px;left:-150px;opacity:0.14"><path d="M10 230 C 150 230, 210 170, 280 120 S 460 40, 610 60" fill="none" stroke="#F7F6F2" stroke-width="22" stroke-linecap="round"></path></svg>
+  <div style="display:flex;align-items:center;justify-content:space-between;position:relative">
+    <a href="#" class="ib" aria-label="Open menu" style="background:rgba(247,246,242,0.1);border-color:rgba(247,246,242,0.25);color:#F7F6F2"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg></a>
+    <div style="display:flex;align-items:center;gap:10px"><img src="/assets/eden-logo.png" alt="Eden" style="height:20px;width:auto;display:block"><span aria-hidden="true" style="width:1px;height:14px;background:rgba(247,246,242,0.4)"></span><span style="font-size:11px;letter-spacing:.22em;font-weight:600;color:#F7F6F2">CLEAN OPS</span></div>
+    <a href="#" class="ib" aria-label="Office inbox, 2 to check" style="background:rgba(247,246,242,0.1);border-color:rgba(247,246,242,0.25);color:#F7F6F2;position:relative"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></svg><span style="position:absolute;top:8px;right:9px;width:9px;height:9px;border-radius:999px;background:#F2B544;border:2px solid #28412F"></span></a>
+  </div>
+  <div style="position:relative;margin-top:28px">
+    <p style="margin:0;font-size:13px;color:rgba(247,246,242,0.75)">Saturday 28 November 2026, 14:40</p>
+    <h1 class="t1" style="color:#F7F6F2;font-size:32px;margin-top:6px">Good afternoon, Ayobami</h1>
+  </div>
+</div>
+<div style="background:#F7F6F2;border-radius:28px 28px 0 0;margin-top:-28px;position:relative;padding:20px 16px 24px;display:flex;flex-direction:column;gap:16px">
+  <section class="card" style="background:#FCFBF7">
+    <div style="display:flex;justify-content:space-between;align-items:center">
+      <div><h2 class="t2">Getting started</h2><p class="s m" style="margin:2px 0 0">2 of 4 done</p></div>
+      <button type="button" style="border:0;background:none;font:inherit;font-weight:600;color:#28412F;height:44px;padding:0 4px;cursor:pointer">Hide</button>
+    </div>
+    <div style="height:6px;border-radius:99px;background:#ECEAE4"><div style="width:50%;height:6px;border-radius:99px;background:#28412F"></div></div>
+    <div style="display:flex;flex-direction:column;gap:4px"><a href="#" style="display:flex;align-items:center;gap:12px;min-height:40px;color:#0F1117"><span style="width:24px;height:24px;border-radius:999px;background:#28412F;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F7F6F2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17 19 7"/></svg></span><span class="m" style="flex:1;text-decoration:line-through">Add business details</span></a><a href="#" style="display:flex;align-items:center;gap:12px;min-height:40px;color:#0F1117"><span style="width:24px;height:24px;border-radius:999px;background:#28412F;display:flex;align-items:center;justify-content:center;flex:none"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#F7F6F2" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5 10 17 19 7"/></svg></span><span class="m" style="flex:1;text-decoration:line-through">Add your first customer</span></a><a href="#" style="display:flex;align-items:center;gap:12px;min-height:40px;color:#0F1117"><span style="width:24px;height:24px;border-radius:999px;border:1.5px solid #C9CBC3;flex:none;box-sizing:border-box"></span><span style="flex:1;font-weight:600">Schedule your first job</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6D66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a><a href="#" style="display:flex;align-items:center;gap:12px;min-height:40px;color:#0F1117"><span style="width:24px;height:24px;border-radius:999px;border:1.5px solid #C9CBC3;flex:none;box-sizing:border-box"></span><span style="flex:1;font-weight:600">Add your first cleaner</span><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#6B6D66" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a></div>
+  </section>
+  <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+    <a href="#" class="btn bp"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg>New quote</a>
+    <a href="#" class="btn bo"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>New job</a>
+  </div>
+  <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px"><div class="card" style="padding:14px 12px;gap:2px"><span style="font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600">3</span><span class="s m">Jobs today</span></div><div class="card" style="padding:14px 12px;gap:2px"><span style="font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600">19</span><span class="s m">Jobs this week</span></div><div class="card" style="padding:14px 12px;gap:2px"><span style="font-family:Fraunces,Georgia,serif;font-size:24px;font-weight:600">£186</span><span class="s m">Revenue today</span></div></div>
+  <section class="card" style="gap:4px">
+    <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:6px"><h2 class="t2">Office inbox</h2><span class="chip c2">2 to check</span></div>
+    <a href="#" class="row" style="border-top:0;flex-direction:column;align-items:flex-start;gap:2px"><span class="b">Sarah can't make Monday's job</span><span class="s m">Mon 30 Nov · 09:00 · Mrs Patel</span></a>
+    <a href="#" class="row" style="font-weight:700">1 past visit isn't marked done</a>
+    <a href="#" class="btn bo bs" style="margin-top:6px">Open inbox</a>
+  </section>
+  <section style="display:flex;flex-direction:column;gap:10px">
+    <div style="display:flex;justify-content:space-between;align-items:center"><h2 class="t2">Today's jobs</h2><a href="#" class="btn bp" style="height:44px;font-size:15px;padding:0 16px;border-radius:999px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M5 12h14"/></svg>Add</a></div>
+    <div class="card" style="padding:4px 16px">
+      <a href="#" class="row" style="border-top:0;"><span style="width:48px;flex:none;font-weight:700;font-variant-numeric:tabular-nums">09:00</span><span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><span class="b">Mrs Patel</span><span class="s m">Regular clean · Sarah</span></span><span class="chip c3">Done</span></a>
+      <a href="#" class="row" style=""><span style="width:48px;flex:none;font-weight:700;font-variant-numeric:tabular-nums">12:30</span><span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><span class="b">Harbour View Flats</span><span class="s m">Commercial clean · Sarah, Tunde</span></span><span class="chip c2">In progress</span></a>
+      <a href="#" class="row" style=""><span style="width:48px;flex:none;font-weight:700;font-variant-numeric:tabular-nums">16:00</span><span style="flex:1;min-width:0;display:flex;flex-direction:column;gap:2px"><span class="b">James Whitfield</span><span class="s m">Deep clean · Tunde</span></span><span class="chip c1">Coming up</span></a>
+    </div>
+  </section>
+  <section class="card" style="padding:0;gap:0">
+    <div style="padding:16px 16px 12px;display:flex;justify-content:space-between;align-items:baseline"><h2 class="t2">Your week</h2><span class="s m">23 – 29 Nov</span></div>
+    <div style="display:flex;padding:0 10px 16px"><a href="#" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;color:#0F1117"><span class="s m" style="font-weight:600">M</span><span style="background:#F1EFE9;width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700">3</span></a><a href="#" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;color:#0F1117"><span class="s m" style="font-weight:600">T</span><span style="background:#F1EFE9;width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700">2</span></a><a href="#" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;color:#0F1117"><span class="s m" style="font-weight:600">W</span><span style="background:#F1EFE9;width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700">4</span></a><a href="#" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;color:#0F1117"><span class="s m" style="font-weight:600">T</span><span style="background:#F1EFE9;width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700">3</span></a><a href="#" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;color:#0F1117"><span class="s m" style="font-weight:600">F</span><span style="background:#F1EFE9;width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700">5</span></a><a href="#" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;color:#0F1117"><span class="s m" style="font-weight:600">S</span><span style="background:#28412F;color:#F7F6F2;width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700">2</span></a><a href="#" style="flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;color:#0F1117"><span class="s m" style="font-weight:600">S</span><span style="background:#F1EFE9;width:38px;height:38px;border-radius:12px;display:flex;align-items:center;justify-content:center;font-weight:700">·</span></a></div>
+    <div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:1px solid #EFEDE6">
+      <div style="padding:12px 16px;display:flex;flex-direction:column"><span class="b" style="font-size:18px">19</span><span class="s m">Jobs</span></div>
+      <div style="padding:12px 16px;display:flex;flex-direction:column;border-left:1px solid #EFEDE6"><span class="b" style="font-size:18px">41.5</span><span class="s m">Hours</span></div>
+      <div style="padding:12px 16px;display:flex;flex-direction:column;border-left:1px solid #EFEDE6"><span class="b" style="font-size:18px">£1,140</span><span class="s m">Revenue</span></div>
+    </div>
+    <a href="#" style="border-top:1px solid #EFEDE6;height:48px;display:flex;align-items:center;justify-content:center;gap:6px;font-weight:600">View full week<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></a>
+  </section>
+  <section class="card" style="gap:0">
+    <div style="display:flex;justify-content:space-between;align-items:baseline;margin-bottom:6px"><h2 class="t2">Team today</h2><span class="s m">3 members</span></div>
+    <a href="#" class="row" style="border-top:0;"><span class="av">SA</span><span style="flex:1;display:flex;flex-direction:column"><span class="b">Sarah Adams</span><span class="s m">2 cleans today</span></span><span class="chip c3">Available</span></a><a href="#" class="row" style=""><span class="av">TO</span><span style="flex:1;display:flex;flex-direction:column"><span class="b">Tunde Okafor</span><span class="s m">1 clean today</span></span><span class="chip c3">Available</span></a><a href="#" class="row" style=""><span class="av">ML</span><span style="flex:1;display:flex;flex-direction:column"><span class="b">Megan Lewis</span><span class="s m">0 cleans today</span></span><span class="chip c4">Off today</span></a>
+  </section>
+  <section class="card">
+    <div style="display:flex;align-items:center;gap:8px">
+      <button type="button" class="ib" aria-label="Previous month"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+      <h2 class="t2" style="flex:1;text-align:center">November 2026</h2>
+      <button type="button" class="ib" aria-label="Next month"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="m9 6 6 6-6 6"/></svg></button>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px">
+      <div style="background:#F7F6F2;border-radius:14px;padding:12px"><div class="b" style="font-size:18px">62</div><div class="s m">Jobs done</div></div>
+      <div style="background:#F7F6F2;border-radius:14px;padding:12px"><div class="b" style="font-size:18px">14</div><div class="s m">Coming up</div></div>
+      <div style="background:#F7F6F2;border-radius:14px;padding:12px"><div class="b" style="font-size:18px">94%</div><div class="s m">Completion rate</div></div>
+      <div style="background:#F7F6F2;border-radius:14px;padding:12px"><div class="b" style="font-size:18px">£4,320</div><div class="s m">Predicted revenue</div></div>
+    </div>
+  </section>
+</div>
+<nav class="nav" aria-label="Main"><a href="#" class="on" aria-current="page"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10.5 12 4l8 6.5V20a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1z"/></svg></span>Home</a><a href="#"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h4"/></svg></span>Jobs</a><a href="#"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>Calendar</a><a href="#"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l5 5v13H6z"/><path d="M14 3v5h5M9 13h7M9 17h5"/></svg></span>Quotes</a><a href="#"><span><svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6M16 4.6a3.5 3.5 0 0 1 0 6.8M18 14.3c1.9.8 3 2.8 3 5.7"/></svg></span>Customers</a></nav>
+</div>
+
+</body>
+</html>
