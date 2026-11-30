@@ -35,7 +35,10 @@ export default async function handler(req, res) {
   }
 
   const body = req.body || {};
-  const fail = () => res.redirect(303, '/request-access?error=1');
+  const fail = (code, detail) => {
+    console.error(`[request-access] ${code}:`, detail);
+    return res.redirect(303, `/request-access?error=${code}`);
+  };
 
   // Honeypot: real people never fill this in. Pretend it worked.
   if (body.website) return res.redirect(303, '/thanks');
@@ -48,13 +51,12 @@ export default async function handler(req, res) {
   const current = String(body.current ?? '').trim().slice(0, 2000);
 
   const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email);
-  if (!name || !business || !emailOk || !TEAM_SIZES.includes(team)) return fail();
+  const missing = [!name && 'name', !business && 'business', !emailOk && 'email', !TEAM_SIZES.includes(team) && 'team'].filter(Boolean);
+  if (missing.length) return fail('details', { missing, contentType: req.headers['content-type'], bodyType: typeof req.body });
 
   const { RESEND_API_KEY, CONTACT_EMAIL, FROM_EMAIL } = process.env;
-  if (!RESEND_API_KEY || !CONTACT_EMAIL || !FROM_EMAIL) {
-    console.error('Missing RESEND_API_KEY, CONTACT_EMAIL or FROM_EMAIL');
-    return fail();
-  }
+  const unset = [!RESEND_API_KEY && 'RESEND_API_KEY', !CONTACT_EMAIL && 'CONTACT_EMAIL', !FROM_EMAIL && 'FROM_EMAIL'].filter(Boolean);
+  if (unset.length) return fail('setup', { unset });
 
   const rows = [
     ['Name', name],
@@ -103,7 +105,6 @@ export default async function handler(req, res) {
 
     return res.redirect(303, '/thanks');
   } catch (err) {
-    console.error('Team email failed', err);
-    return fail();
+    return fail('send', err.message);
   }
 }

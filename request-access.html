@@ -66,7 +66,7 @@ footer a{color:#F7F6F2}
 <main class="wrap">
   <div class="grid">
     <form method="post" action="/api/request-access" novalidate>
-      <div class="err full" id="err" role="alert">Something went wrong sending your request. Please check your details and try again, or email <a href="mailto:hello@edencleanops.co.uk">hello@edencleanops.co.uk</a>.</div>
+      <div class="err full" id="err" role="alert"><span id="errmsg">Something went wrong sending your request.</span> Please try again, or email <a href="mailto:hello@edencleanops.co.uk">hello@edencleanops.co.uk</a>.</div>
       <label>Your name<input name="name" autocomplete="name" required maxlength="120"></label>
       <label>Business name<input name="business" autocomplete="organization" required maxlength="160"></label>
       <label>Email<input name="email" type="email" autocomplete="email" required maxlength="200"></label>
@@ -100,7 +100,16 @@ footer a{color:#F7F6F2}
 
 <footer><div class="wrap"><span>Eden Clean Ops, the first product from Eden Ops.</span><span><a href="/">Back to home</a></span></div></footer>
 <script>
-if (new URLSearchParams(location.search).has('error')) document.getElementById('err').classList.add('show');
+var code = new URLSearchParams(location.search).get('error');
+if (code) {
+  var msgs = {
+    details: 'Please fill in your name, business name, a valid email and how many cleaners you have.',
+    setup: 'Our form isn\u2019t set up correctly yet (code: setup).',
+    send: 'We couldn\u2019t send your request just now (code: send).'
+  };
+  document.getElementById('errmsg').textContent = msgs[code] || 'Something went wrong sending your request.';
+  document.getElementById('err').classList.add('show');
+}
 </script>
 </body>
 </html>
